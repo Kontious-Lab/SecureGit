@@ -3,7 +3,7 @@
 
 set -eu
 
-REPO_URL='https://github.com/Ozag-Labs/SecureGitX.git'
+REPO_URL='https://github.com/Kontious-Lab/SecureGit.git'
 REPO_REF='main'  
 PACKAGE='securegitx'
 MIN_PYTHON='3.10'
