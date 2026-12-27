@@ -10,14 +10,14 @@
 
 ---
 
-SecureGitX is a local first pre-commit secret reviewer that blocks API keys, tokens, credentials, or sensitive filenames before they get committed.
+SecureGit is a local first pre-commit secret reviewer that blocks API keys, tokens, credentials, or sensitive filenames before they get committed.
 
 ---
 
 ## One Liner 
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/Ozag-Labs/SecureGitX/main/install | bash
+curl -fsSL https://raw.githubusercontent.com/Kontious-Lab//SecureGit/main/install | bash
 ```
 
 ---
