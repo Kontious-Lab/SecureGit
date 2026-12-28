@@ -1,4 +1,4 @@
-"""poleface: visual display for icons, color, banner and separators."""
+"""terminal: visual display for icons, color, banner and separators."""
 
 from __future__ import annotations
 
